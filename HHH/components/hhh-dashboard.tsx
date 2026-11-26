@@ -2,6 +2,7 @@
 /** HHH 研究终端 — 总览 Dashboard */
 import { useState } from 'react';
 import { ArrowUpRight } from 'lucide-react';
+import { ResearchLink } from './hhh-research-estimates';
 import {
   ChartFootnote,
   ChartModeBar,
@@ -61,6 +62,7 @@ export default function Dashboard({
 
   return (
     <div className="tm-module">
+      <ResearchLink />
       {/* 顶部：策略选择 + 口径标注 */}
       <div className="tm-strip">
         <div className="tm-strip-main">

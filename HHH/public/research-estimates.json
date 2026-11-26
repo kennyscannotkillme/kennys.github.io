@@ -1,0 +1,1545 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "status": "CROSS_PROVIDER_RESEARCH_ESTIMATE",
+      "signal_date": "20261126",
+      "entry_date": "20261127",
+      "created_at": "2026-11-26T19:49:26.386757+08:00",
+      "model_version": "HHH_ALL_A_RETURN_RIDGE_V1",
+      "ranked_count": 5357,
+      "source_note": "跨源研究估算。沿用冻结 Ridge V1 参数；11/20原生因子锚点经逐股跨日同源比率衔接，缺配对因子时采用真实前日收盘/当日前收报价比。11/23至11/26原生Tushare因子仍缺。收益为模型预期毛价格收益，未扣交易成本。本次未取得新的东财因子对照；第三情景仅在历史尺度链中采用已保存的东财核对，新增两日沿用报价比，不能视为今日独立第三源验证。60个席位中10个简称沿用冻结身份快照，本日未取得新名称核对。",
+      "coverage_note": "11/25行情5573只，同花顺双日因子4828只，报价补估中704只进入本期排名；11/26行情5578只，同花顺双日因子4830只，报价补估中705只进入本期排名；本期5357只合格股票。缺精确前一交易日行情的股票不补价。20261126有1只同花顺因子比与行情前收相差超半分钱，主版排除此配对并按真实报价补估。",
+      "horizons": [
+        {
+          "days": 1,
+          "exit_date": "20261130",
+          "top20_expected_return": 0.001272837534464131,
+          "candidates": [
+            {
+              "rank": 1,
+              "ticker": "300600.SZ",
+              "name": "国瑞科技",
+              "expected_return": 0.0024225278261642393,
+              "reference_close": 8.24,
+              "realized_return": null
+            },
+            {
+              "rank": 2,
+              "ticker": "002728.SZ",
+              "name": "特一药业",
+              "expected_return": 0.001867807600367929,
+              "reference_close": 8.64,
+              "realized_return": null
+            },
+            {
+              "rank": 3,
+              "ticker": "600223.SH",
+              "name": "福瑞达",
+              "expected_return": 0.001431489668503651,
+              "reference_close": 5.52,
+              "realized_return": null
+            },
+            {
+              "rank": 4,
+              "ticker": "603131.SH",
+              "name": "上海沪工",
+              "expected_return": 0.001431319626935084,
+              "reference_close": 13.35,
+              "realized_return": null
+            },
+            {
+              "rank": 5,
+              "ticker": "920576.BJ",
+              "name": "天力复合",
+              "expected_return": 0.001385005801550199,
+              "reference_close": 30.67,
+              "realized_return": null
+            },
+            {
+              "rank": 6,
+              "ticker": "300136.SZ",
+              "name": "信维通信",
+              "expected_return": 0.0013647988334755325,
+              "reference_close": 38.44,
+              "realized_return": null
+            },
+            {
+              "rank": 7,
+              "ticker": "601009.SH",
+              "name": "南京银行",
+              "expected_return": 0.001328526609207101,
+              "reference_close": 13.4,
+              "realized_return": null
+            },
+            {
+              "rank": 8,
+              "ticker": "002865.SZ",
+              "name": "钧达股份",
+              "expected_return": 0.0011478104379285593,
+              "reference_close": 29.47,
+              "realized_return": null
+            },
+            {
+              "rank": 9,
+              "ticker": "601216.SH",
+              "name": "君正集团",
+              "expected_return": 0.0011431177406863381,
+              "reference_close": 4.73,
+              "realized_return": null
+            },
+            {
+              "rank": 10,
+              "ticker": "000807.SZ",
+              "name": "云铝股份",
+              "expected_return": 0.001142758223090227,
+              "reference_close": 20.35,
+              "realized_return": null
+            },
+            {
+              "rank": 11,
+              "ticker": "601838.SH",
+              "name": "成都银行",
+              "expected_return": 0.001127408060848952,
+              "reference_close": 21.3,
+              "realized_return": null
+            },
+            {
+              "rank": 12,
+              "ticker": "600901.SH",
+              "name": "江苏金租",
+              "expected_return": 0.00110633625145719,
+              "reference_close": 7.89,
+              "realized_return": null
+            },
+            {
+              "rank": 13,
+              "ticker": "600968.SH",
+              "name": "海油发展",
+              "expected_return": 0.0011051617871722388,
+              "reference_close": 4.18,
+              "realized_return": null
+            },
+            {
+              "rank": 14,
+              "ticker": "601328.SH",
+              "name": "交通银行",
+              "expected_return": 0.0010952034717460184,
+              "reference_close": 9.27,
+              "realized_return": null
+            },
+            {
+              "rank": 15,
+              "ticker": "600737.SH",
+              "name": "中粮糖业",
+              "expected_return": 0.0010877313476967015,
+              "reference_close": 11.3,
+              "realized_return": null
+            },
+            {
+              "rank": 16,
+              "ticker": "601808.SH",
+              "name": "中海油服",
+              "expected_return": 0.0010667662219504713,
+              "reference_close": 12.09,
+              "realized_return": null
+            },
+            {
+              "rank": 17,
+              "ticker": "601998.SH",
+              "name": "中信银行",
+              "expected_return": 0.001062671340504816,
+              "reference_close": 9.7,
+              "realized_return": null
+            },
+            {
+              "rank": 18,
+              "ticker": "601916.SH",
+              "name": "浙商银行",
+              "expected_return": 0.0010505631079993911,
+              "reference_close": 3.1,
+              "realized_return": null
+            },
+            {
+              "rank": 19,
+              "ticker": "920656.BJ",
+              "name": "海昇药业",
+              "expected_return": 0.0010492270491333886,
+              "reference_close": 12.2,
+              "realized_return": null
+            },
+            {
+              "rank": 20,
+              "ticker": "300326.SZ",
+              "name": "ST凯利",
+              "expected_return": 0.0010405196828645884,
+              "reference_close": 6.32,
+              "realized_return": null
+            }
+          ]
+        },
+        {
+          "days": 3,
+          "exit_date": "20261202",
+          "top20_expected_return": -0.0010031308186874129,
+          "candidates": [
+            {
+              "rank": 1,
+              "ticker": "000554.SZ",
+              "name": "泰山石油",
+              "expected_return": -0.00017857780268919904,
+              "reference_close": 5.25,
+              "realized_return": null
+            },
+            {
+              "rank": 2,
+              "ticker": "603727.SH",
+              "name": "博迈科",
+              "expected_return": -0.0002599074683596308,
+              "reference_close": 16.15,
+              "realized_return": null
+            },
+            {
+              "rank": 3,
+              "ticker": "000807.SZ",
+              "name": "云铝股份",
+              "expected_return": -0.0003946578015194338,
+              "reference_close": 20.35,
+              "realized_return": null
+            },
+            {
+              "rank": 4,
+              "ticker": "603680.SH",
+              "name": "今创集团",
+              "expected_return": -0.0004992511921848436,
+              "reference_close": 9.47,
+              "realized_return": null
+            },
+            {
+              "rank": 5,
+              "ticker": "300516.SZ",
+              "name": "久之洋",
+              "expected_return": -0.000696716937257159,
+              "reference_close": 25.25,
+              "realized_return": null
+            },
+            {
+              "rank": 6,
+              "ticker": "920599.BJ",
+              "name": "同力股份",
+              "expected_return": -0.0007258789836461933,
+              "reference_close": 15.45,
+              "realized_return": null
+            },
+            {
+              "rank": 7,
+              "ticker": "601808.SH",
+              "name": "中海油服",
+              "expected_return": -0.0007448446427832031,
+              "reference_close": 12.09,
+              "realized_return": null
+            },
+            {
+              "rank": 8,
+              "ticker": "002361.SZ",
+              "name": "神剑股份",
+              "expected_return": -0.0007598911355912214,
+              "reference_close": 7.51,
+              "realized_return": null
+            },
+            {
+              "rank": 9,
+              "ticker": "920187.BJ",
+              "name": "通领科技",
+              "expected_return": -0.0007685103549866386,
+              "reference_close": 13.5,
+              "realized_return": null
+            },
+            {
+              "rank": 10,
+              "ticker": "300045.SZ",
+              "name": "华力创通",
+              "expected_return": -0.001034856865246802,
+              "reference_close": 10.55,
+              "realized_return": null
+            },
+            {
+              "rank": 11,
+              "ticker": "000576.SZ",
+              "name": "甘化科工",
+              "expected_return": -0.0010816503235647318,
+              "reference_close": 6.34,
+              "realized_return": null
+            },
+            {
+              "rank": 12,
+              "ticker": "601168.SH",
+              "name": "西部矿业",
+              "expected_return": -0.0012499343593947608,
+              "reference_close": 24.65,
+              "realized_return": null
+            },
+            {
+              "rank": 13,
+              "ticker": "920261.BJ",
+              "name": "一诺威",
+              "expected_return": -0.0013469260350736038,
+              "reference_close": 9.64,
+              "realized_return": null
+            },
+            {
+              "rank": 14,
+              "ticker": "300600.SZ",
+              "name": "国瑞科技",
+              "expected_return": -0.001365029558382185,
+              "reference_close": 8.24,
+              "realized_return": null
+            },
+            {
+              "rank": 15,
+              "ticker": "600048.SH",
+              "name": "保利发展",
+              "expected_return": -0.0014151610256549411,
+              "reference_close": 5.02,
+              "realized_return": null
+            },
+            {
+              "rank": 16,
+              "ticker": "603703.SH",
+              "name": "盛洋科技",
+              "expected_return": -0.0014341715137447626,
+              "reference_close": 8.4,
+              "realized_return": null
+            },
+            {
+              "rank": 17,
+              "ticker": "601008.SH",
+              "name": "连云港",
+              "expected_return": -0.0014970323722462084,
+              "reference_close": 3.93,
+              "realized_return": null
+            },
+            {
+              "rank": 18,
+              "ticker": "920160.BJ",
+              "name": "北矿检测",
+              "expected_return": -0.001502496834311435,
+              "reference_close": 15.89,
+              "realized_return": null
+            },
+            {
+              "rank": 19,
+              "ticker": "601022.SH",
+              "name": "宁波远洋",
+              "expected_return": -0.0015374358522406576,
+              "reference_close": 7.34,
+              "realized_return": null
+            },
+            {
+              "rank": 20,
+              "ticker": "600648.SH",
+              "name": "外高桥",
+              "expected_return": -0.001569685314870649,
+              "reference_close": 8.18,
+              "realized_return": null
+            }
+          ]
+        },
+        {
+          "days": 5,
+          "exit_date": "20261204",
+          "top20_expected_return": -0.004809102711281222,
+          "candidates": [
+            {
+              "rank": 1,
+              "ticker": "600107.SH",
+              "name": "*ST尔雅",
+              "expected_return": -0.0036034959293269856,
+              "reference_close": 4.04,
+              "realized_return": null
+            },
+            {
+              "rank": 2,
+              "ticker": "603727.SH",
+              "name": "博迈科",
+              "expected_return": -0.00361944053579711,
+              "reference_close": 16.15,
+              "realized_return": null
+            },
+            {
+              "rank": 3,
+              "ticker": "920599.BJ",
+              "name": "同力股份",
+              "expected_return": -0.0039040601614176358,
+              "reference_close": 15.45,
+              "realized_return": null
+            },
+            {
+              "rank": 4,
+              "ticker": "000554.SZ",
+              "name": "泰山石油",
+              "expected_return": -0.004028118225290327,
+              "reference_close": 5.25,
+              "realized_return": null
+            },
+            {
+              "rank": 5,
+              "ticker": "002691.SZ",
+              "name": "*ST冀凯",
+              "expected_return": -0.004471268464326024,
+              "reference_close": 3.19,
+              "realized_return": null
+            },
+            {
+              "rank": 6,
+              "ticker": "603680.SH",
+              "name": "今创集团",
+              "expected_return": -0.004651025117484126,
+              "reference_close": 9.47,
+              "realized_return": null
+            },
+            {
+              "rank": 7,
+              "ticker": "920261.BJ",
+              "name": "一诺威",
+              "expected_return": -0.004671694382519185,
+              "reference_close": 9.64,
+              "realized_return": null
+            },
+            {
+              "rank": 8,
+              "ticker": "603528.SH",
+              "name": "多伦科技",
+              "expected_return": -0.004689629681127325,
+              "reference_close": 5.89,
+              "realized_return": null
+            },
+            {
+              "rank": 9,
+              "ticker": "001317.SZ",
+              "name": "三羊马",
+              "expected_return": -0.004722685645118683,
+              "reference_close": 36.53,
+              "realized_return": null
+            },
+            {
+              "rank": 10,
+              "ticker": "600182.SH",
+              "name": "S佳通",
+              "expected_return": -0.004747759342090735,
+              "reference_close": 9.75,
+              "realized_return": null
+            },
+            {
+              "rank": 11,
+              "ticker": "002249.SZ",
+              "name": "大洋电机",
+              "expected_return": -0.004887172150232141,
+              "reference_close": 6.25,
+              "realized_return": null
+            },
+            {
+              "rank": 12,
+              "ticker": "002679.SZ",
+              "name": "福建金森",
+              "expected_return": -0.005137114566870382,
+              "reference_close": 8.14,
+              "realized_return": null
+            },
+            {
+              "rank": 13,
+              "ticker": "601022.SH",
+              "name": "宁波远洋",
+              "expected_return": -0.005237830557716832,
+              "reference_close": 7.34,
+              "realized_return": null
+            },
+            {
+              "rank": 14,
+              "ticker": "920735.BJ",
+              "name": "德源药业",
+              "expected_return": -0.0052598420089573165,
+              "reference_close": 18.34,
+              "realized_return": null
+            },
+            {
+              "rank": 15,
+              "ticker": "300177.SZ",
+              "name": "中海达",
+              "expected_return": -0.005278450128870734,
+              "reference_close": 4.96,
+              "realized_return": null
+            },
+            {
+              "rank": 16,
+              "ticker": "601168.SH",
+              "name": "西部矿业",
+              "expected_return": -0.005396408341161197,
+              "reference_close": 24.65,
+              "realized_return": null
+            },
+            {
+              "rank": 17,
+              "ticker": "600663.SH",
+              "name": "陆家嘴",
+              "expected_return": -0.005423087974294786,
+              "reference_close": 6.84,
+              "realized_return": null
+            },
+            {
+              "rank": 18,
+              "ticker": "600276.SH",
+              "name": "恒瑞医药",
+              "expected_return": -0.005461183640334255,
+              "reference_close": 47.35,
+              "realized_return": null
+            },
+            {
+              "rank": 19,
+              "ticker": "000576.SZ",
+              "name": "甘化科工",
+              "expected_return": -0.0054921657433266114,
+              "reference_close": 6.34,
+              "realized_return": null
+            },
+            {
+              "rank": 20,
+              "ticker": "002816.SZ",
+              "name": "*ST和科",
+              "expected_return": -0.005499621629362056,
+              "reference_close": 11.52,
+              "realized_return": null
+            }
+          ]
+        }
+      ],
+      "card_url": "./research/cards/20261127.png"
+    },
+    {
+      "status": "CROSS_PROVIDER_RESEARCH_ESTIMATE",
+      "signal_date": "20261124",
+      "entry_date": "20261125",
+      "created_at": "2026-11-24T22:01:21.578970+08:00",
+      "model_version": "HHH_ALL_A_RETURN_RIDGE_V1",
+      "ranked_count": 5362,
+      "source_note": "Tushare 收盘行情。同花顺 iFinD 双日因子比衔接 11 月 20 日原生因子，缺失时用上日收盘与当日报价昨收补估。",
+      "coverage_note": "当日 5,164 只有同花顺双日因子，410 只采用报价补估。11 月 23、24 日 Tushare 原生因子缺失。",
+      "horizons": [
+        {
+          "days": 1,
+          "exit_date": "20261126",
+          "top20_expected_return": 0.001570677286018984,
+          "candidates": [
+            {
+              "rank": 1,
+              "ticker": "300476.SZ",
+              "name": "胜宏科技",
+              "expected_return": 0.00195636440859254,
+              "reference_close": 122.32,
+              "realized_return": null
+            },
+            {
+              "rank": 2,
+              "ticker": "300394.SZ",
+              "name": "天孚通信",
+              "expected_return": 0.0019257733121555622,
+              "reference_close": 121.57,
+              "realized_return": null
+            },
+            {
+              "rank": 3,
+              "ticker": "002938.SZ",
+              "name": "鹏鼎控股",
+              "expected_return": 0.0018379508316045986,
+              "reference_close": 46.0,
+              "realized_return": null
+            },
+            {
+              "rank": 4,
+              "ticker": "603228.SH",
+              "name": "景旺电子",
+              "expected_return": 0.0017244582136319245,
+              "reference_close": 58.65,
+              "realized_return": null
+            },
+            {
+              "rank": 5,
+              "ticker": "300757.SZ",
+              "name": "罗博特科",
+              "expected_return": 0.001706517631044369,
+              "reference_close": 224.57,
+              "realized_return": null
+            },
+            {
+              "rank": 6,
+              "ticker": "688661.SH",
+              "name": "和林微纳",
+              "expected_return": 0.0016958983210820246,
+              "reference_close": 48.34,
+              "realized_return": null
+            },
+            {
+              "rank": 7,
+              "ticker": "000792.SZ",
+              "name": "盐湖股份",
+              "expected_return": 0.0016757426502949577,
+              "reference_close": 22.1,
+              "realized_return": null
+            },
+            {
+              "rank": 8,
+              "ticker": "301128.SZ",
+              "name": "强瑞技术",
+              "expected_return": 0.0016332213607146559,
+              "reference_close": 62.58,
+              "realized_return": null
+            },
+            {
+              "rank": 9,
+              "ticker": "300684.SZ",
+              "name": "中石科技",
+              "expected_return": 0.0016230716113543819,
+              "reference_close": 51.63,
+              "realized_return": null
+            },
+            {
+              "rank": 10,
+              "ticker": "688025.SH",
+              "name": "杰普特",
+              "expected_return": 0.0015842330537709295,
+              "reference_close": 236.83,
+              "realized_return": null
+            },
+            {
+              "rank": 11,
+              "ticker": "301200.SZ",
+              "name": "大族数控",
+              "expected_return": 0.001548916553417128,
+              "reference_close": 132.19,
+              "realized_return": null
+            },
+            {
+              "rank": 12,
+              "ticker": "300939.SZ",
+              "name": "秋田微",
+              "expected_return": 0.0015218395961031266,
+              "reference_close": 51.36,
+              "realized_return": null
+            },
+            {
+              "rank": 13,
+              "ticker": "301486.SZ",
+              "name": "致尚科技",
+              "expected_return": 0.0014562833590115493,
+              "reference_close": 128.2,
+              "realized_return": null
+            },
+            {
+              "rank": 14,
+              "ticker": "688167.SH",
+              "name": "炬光科技",
+              "expected_return": 0.0014393090940105191,
+              "reference_close": 111.43,
+              "realized_return": null
+            },
+            {
+              "rank": 15,
+              "ticker": "688719.SH",
+              "name": "爱科赛博",
+              "expected_return": 0.0014342258713873541,
+              "reference_close": 34.61,
+              "realized_return": null
+            },
+            {
+              "rank": 16,
+              "ticker": "600183.SH",
+              "name": "生益科技",
+              "expected_return": 0.0013996303258450955,
+              "reference_close": 61.6,
+              "realized_return": null
+            },
+            {
+              "rank": 17,
+              "ticker": "300833.SZ",
+              "name": "浩洋股份",
+              "expected_return": 0.0013772105038735477,
+              "reference_close": 36.33,
+              "realized_return": null
+            },
+            {
+              "rank": 18,
+              "ticker": "300620.SZ",
+              "name": "光库科技",
+              "expected_return": 0.0013306416218586033,
+              "reference_close": 165.25,
+              "realized_return": null
+            },
+            {
+              "rank": 19,
+              "ticker": "688150.SH",
+              "name": "莱特光电",
+              "expected_return": 0.0012776449145170472,
+              "reference_close": 25.8,
+              "realized_return": null
+            },
+            {
+              "rank": 20,
+              "ticker": "002384.SZ",
+              "name": "东山精密",
+              "expected_return": 0.0012646124861097666,
+              "reference_close": 72.7,
+              "realized_return": null
+            }
+          ]
+        },
+        {
+          "days": 3,
+          "exit_date": "20261130",
+          "top20_expected_return": -0.0004917043040894112,
+          "candidates": [
+            {
+              "rank": 1,
+              "ticker": "603828.SH",
+              "name": "*ST利达",
+              "expected_return": 0.0011897735672740644,
+              "reference_close": 4.02,
+              "realized_return": null
+            },
+            {
+              "rank": 2,
+              "ticker": "688719.SH",
+              "name": "爱科赛博",
+              "expected_return": 9.071348774187041e-05,
+              "reference_close": 34.61,
+              "realized_return": null
+            },
+            {
+              "rank": 3,
+              "ticker": "300833.SZ",
+              "name": "浩洋股份",
+              "expected_return": 8.060737311445243e-05,
+              "reference_close": 36.33,
+              "realized_return": null
+            },
+            {
+              "rank": 4,
+              "ticker": "002938.SZ",
+              "name": "鹏鼎控股",
+              "expected_return": -0.00022635644753861515,
+              "reference_close": 46.0,
+              "realized_return": null
+            },
+            {
+              "rank": 5,
+              "ticker": "300939.SZ",
+              "name": "秋田微",
+              "expected_return": -0.00023387793903089857,
+              "reference_close": 51.36,
+              "realized_return": null
+            },
+            {
+              "rank": 6,
+              "ticker": "603308.SH",
+              "name": "应流股份",
+              "expected_return": -0.0002507260002588543,
+              "reference_close": 26.86,
+              "realized_return": null
+            },
+            {
+              "rank": 7,
+              "ticker": "301196.SZ",
+              "name": "唯科科技",
+              "expected_return": -0.0003776099386562882,
+              "reference_close": 55.2,
+              "realized_return": null
+            },
+            {
+              "rank": 8,
+              "ticker": "688028.SH",
+              "name": "沃尔德",
+              "expected_return": -0.00038935011973214965,
+              "reference_close": 60.31,
+              "realized_return": null
+            },
+            {
+              "rank": 9,
+              "ticker": "300476.SZ",
+              "name": "胜宏科技",
+              "expected_return": -0.00052688582739846,
+              "reference_close": 122.32,
+              "realized_return": null
+            },
+            {
+              "rank": 10,
+              "ticker": "300394.SZ",
+              "name": "天孚通信",
+              "expected_return": -0.0005603698824142573,
+              "reference_close": 121.57,
+              "realized_return": null
+            },
+            {
+              "rank": 11,
+              "ticker": "600685.SH",
+              "name": "中船防务",
+              "expected_return": -0.0006113967384828913,
+              "reference_close": 23.64,
+              "realized_return": null
+            },
+            {
+              "rank": 12,
+              "ticker": "688581.SH",
+              "name": "安杰思",
+              "expected_return": -0.0006316156119753526,
+              "reference_close": 47.84,
+              "realized_return": null
+            },
+            {
+              "rank": 13,
+              "ticker": "301083.SZ",
+              "name": "百胜智能",
+              "expected_return": -0.0006978849198369724,
+              "reference_close": 11.04,
+              "realized_return": null
+            },
+            {
+              "rank": 14,
+              "ticker": "300757.SZ",
+              "name": "罗博特科",
+              "expected_return": -0.0008391739798742754,
+              "reference_close": 224.57,
+              "realized_return": null
+            },
+            {
+              "rank": 15,
+              "ticker": "301128.SZ",
+              "name": "强瑞技术",
+              "expected_return": -0.0008767777888777878,
+              "reference_close": 62.58,
+              "realized_return": null
+            },
+            {
+              "rank": 16,
+              "ticker": "002691.SZ",
+              "name": "*ST冀凯",
+              "expected_return": -0.0009201987576320059,
+              "reference_close": 3.24,
+              "realized_return": null
+            },
+            {
+              "rank": 17,
+              "ticker": "301633.SZ",
+              "name": "港迪技术",
+              "expected_return": -0.0009652201052390923,
+              "reference_close": 48.99,
+              "realized_return": null
+            },
+            {
+              "rank": 18,
+              "ticker": "600315.SH",
+              "name": "上海家化",
+              "expected_return": -0.0010184512735216204,
+              "reference_close": 16.02,
+              "realized_return": null
+            },
+            {
+              "rank": 19,
+              "ticker": "603162.SH",
+              "name": "海通发展",
+              "expected_return": -0.0010299845174299204,
+              "reference_close": 9.54,
+              "realized_return": null
+            },
+            {
+              "rank": 20,
+              "ticker": "600183.SH",
+              "name": "生益科技",
+              "expected_return": -0.0010393006620191682,
+              "reference_close": 61.6,
+              "realized_return": null
+            }
+          ]
+        },
+        {
+          "days": 5,
+          "exit_date": "20261202",
+          "top20_expected_return": -0.0037334096698822907,
+          "candidates": [
+            {
+              "rank": 1,
+              "ticker": "603828.SH",
+              "name": "*ST利达",
+              "expected_return": -0.0005282516064881648,
+              "reference_close": 4.02,
+              "realized_return": null
+            },
+            {
+              "rank": 2,
+              "ticker": "002691.SZ",
+              "name": "*ST冀凯",
+              "expected_return": -0.0025324948849688536,
+              "reference_close": 3.24,
+              "realized_return": null
+            },
+            {
+              "rank": 3,
+              "ticker": "300957.SZ",
+              "name": "贝泰妮",
+              "expected_return": -0.002913049680925904,
+              "reference_close": 26.0,
+              "realized_return": null
+            },
+            {
+              "rank": 4,
+              "ticker": "600663.SH",
+              "name": "陆家嘴",
+              "expected_return": -0.003156003961860218,
+              "reference_close": 6.87,
+              "realized_return": null
+            },
+            {
+              "rank": 5,
+              "ticker": "600516.SH",
+              "name": "方大炭素",
+              "expected_return": -0.003539638863110313,
+              "reference_close": 4.03,
+              "realized_return": null
+            },
+            {
+              "rank": 6,
+              "ticker": "301633.SZ",
+              "name": "港迪技术",
+              "expected_return": -0.0035944059204603977,
+              "reference_close": 48.99,
+              "realized_return": null
+            },
+            {
+              "rank": 7,
+              "ticker": "600026.SH",
+              "name": "中远海能",
+              "expected_return": -0.0037382792936913665,
+              "reference_close": 16.47,
+              "realized_return": null
+            },
+            {
+              "rank": 8,
+              "ticker": "600120.SH",
+              "name": "浙江东方",
+              "expected_return": -0.003965432269315096,
+              "reference_close": 3.84,
+              "realized_return": null
+            },
+            {
+              "rank": 9,
+              "ticker": "603605.SH",
+              "name": "珀莱雅",
+              "expected_return": -0.003997314208615422,
+              "reference_close": 47.79,
+              "realized_return": null
+            },
+            {
+              "rank": 10,
+              "ticker": "603489.SH",
+              "name": "八方股份",
+              "expected_return": -0.004005722943455905,
+              "reference_close": 22.43,
+              "realized_return": null
+            },
+            {
+              "rank": 11,
+              "ticker": "002743.SZ",
+              "name": "ST富煌",
+              "expected_return": -0.004024993055462757,
+              "reference_close": 3.47,
+              "realized_return": null
+            },
+            {
+              "rank": 12,
+              "ticker": "601022.SH",
+              "name": "宁波远洋",
+              "expected_return": -0.0040564057034979,
+              "reference_close": 7.44,
+              "realized_return": null
+            },
+            {
+              "rank": 13,
+              "ticker": "600685.SH",
+              "name": "中船防务",
+              "expected_return": -0.004083123164249617,
+              "reference_close": 23.64,
+              "realized_return": null
+            },
+            {
+              "rank": 14,
+              "ticker": "688581.SH",
+              "name": "安杰思",
+              "expected_return": -0.004084550782894804,
+              "reference_close": 47.84,
+              "realized_return": null
+            },
+            {
+              "rank": 15,
+              "ticker": "000002.SZ",
+              "name": "万科A",
+              "expected_return": -0.00409688540096988,
+              "reference_close": 2.81,
+              "realized_return": null
+            },
+            {
+              "rank": 16,
+              "ticker": "600315.SH",
+              "name": "上海家化",
+              "expected_return": -0.004294306144197079,
+              "reference_close": 16.02,
+              "realized_return": null
+            },
+            {
+              "rank": 17,
+              "ticker": "600648.SH",
+              "name": "外高桥",
+              "expected_return": -0.004374347069442569,
+              "reference_close": 8.2,
+              "realized_return": null
+            },
+            {
+              "rank": 18,
+              "ticker": "688306.SH",
+              "name": "均普智能",
+              "expected_return": -0.004441002933169111,
+              "reference_close": 8.4,
+              "realized_return": null
+            },
+            {
+              "rank": 19,
+              "ticker": "920119.BJ",
+              "name": "美德乐",
+              "expected_return": -0.004618078549435727,
+              "reference_close": 41.2,
+              "realized_return": null
+            },
+            {
+              "rank": 20,
+              "ticker": "601777.SH",
+              "name": "千里科技",
+              "expected_return": -0.004623906961434719,
+              "reference_close": 6.07,
+              "realized_return": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "status": "CROSS_PROVIDER_RESEARCH_ESTIMATE",
+      "signal_date": "20261123",
+      "entry_date": "20261124",
+      "created_at": "2026-11-24T06:03:32.463788+08:00",
+      "model_version": "HHH_ALL_A_RETURN_RIDGE_V1",
+      "ranked_count": 5362,
+      "source_note": "Tushare 收盘行情。同花顺 iFinD 的同股两日因子比衔接 11 月 20 日原生因子。",
+      "coverage_note": "当日 5,570 只股票有日线，5,569 只有同花顺双日因子。11 月 23 日 Tushare 原生因子缺失。",
+      "horizons": [
+        {
+          "days": 1,
+          "exit_date": "20261125",
+          "top20_expected_return": 0.00346745170512806,
+          "candidates": [
+            {
+              "rank": 1,
+              "ticker": "603960.SH",
+              "name": "克来机电",
+              "expected_return": 0.004318751643174506,
+              "reference_close": 15.37,
+              "realized_return": null
+            },
+            {
+              "rank": 2,
+              "ticker": "002642.SZ",
+              "name": "荣联科技",
+              "expected_return": 0.003996541925817009,
+              "reference_close": 7.99,
+              "realized_return": null
+            },
+            {
+              "rank": 3,
+              "ticker": "002749.SZ",
+              "name": "国光股份",
+              "expected_return": 0.0038229471461412486,
+              "reference_close": 9.25,
+              "realized_return": null
+            },
+            {
+              "rank": 4,
+              "ticker": "000593.SZ",
+              "name": "德龙汇能",
+              "expected_return": 0.003749371431628245,
+              "reference_close": 19.26,
+              "realized_return": null
+            },
+            {
+              "rank": 5,
+              "ticker": "603021.SH",
+              "name": "*ST华鹏",
+              "expected_return": 0.0036174996114234003,
+              "reference_close": 3.2,
+              "realized_return": null
+            },
+            {
+              "rank": 6,
+              "ticker": "002884.SZ",
+              "name": "凌霄泵业",
+              "expected_return": 0.003577443110277365,
+              "reference_close": 17.36,
+              "realized_return": null
+            },
+            {
+              "rank": 7,
+              "ticker": "002579.SZ",
+              "name": "中京电子",
+              "expected_return": 0.0035017634824750406,
+              "reference_close": 14.73,
+              "realized_return": null
+            },
+            {
+              "rank": 8,
+              "ticker": "603231.SH",
+              "name": "索宝蛋白",
+              "expected_return": 0.003420155123886083,
+              "reference_close": 16.79,
+              "realized_return": null
+            },
+            {
+              "rank": 9,
+              "ticker": "601916.SH",
+              "name": "浙商银行",
+              "expected_return": 0.003395620111966942,
+              "reference_close": 3.06,
+              "realized_return": null
+            },
+            {
+              "rank": 10,
+              "ticker": "002771.SZ",
+              "name": "真视通",
+              "expected_return": 0.0033954197332206008,
+              "reference_close": 17.4,
+              "realized_return": null
+            },
+            {
+              "rank": 11,
+              "ticker": "002199.SZ",
+              "name": "东晶电子",
+              "expected_return": 0.0033911347567249853,
+              "reference_close": 10.4,
+              "realized_return": null
+            },
+            {
+              "rank": 12,
+              "ticker": "000009.SZ",
+              "name": "中国宝安",
+              "expected_return": 0.0033910357765153266,
+              "reference_close": 6.46,
+              "realized_return": null
+            },
+            {
+              "rank": 13,
+              "ticker": "300972.SZ",
+              "name": "万辰集团",
+              "expected_return": 0.00337758955463826,
+              "reference_close": 136.5,
+              "realized_return": null
+            },
+            {
+              "rank": 14,
+              "ticker": "300357.SZ",
+              "name": "我武生物",
+              "expected_return": 0.0033342209108824707,
+              "reference_close": 22.0,
+              "realized_return": null
+            },
+            {
+              "rank": 15,
+              "ticker": "603898.SH",
+              "name": "好莱客",
+              "expected_return": 0.0032782130842588164,
+              "reference_close": 14.01,
+              "realized_return": null
+            },
+            {
+              "rank": 16,
+              "ticker": "000893.SZ",
+              "name": "亚钾国际",
+              "expected_return": 0.003180127382795433,
+              "reference_close": 30.68,
+              "realized_return": null
+            },
+            {
+              "rank": 17,
+              "ticker": "600177.SH",
+              "name": "雅戈尔",
+              "expected_return": 0.0031747967648084402,
+              "reference_close": 9.03,
+              "realized_return": null
+            },
+            {
+              "rank": 18,
+              "ticker": "301656.SZ",
+              "name": "联合动力",
+              "expected_return": 0.0031728909757162615,
+              "reference_close": 13.77,
+              "realized_return": null
+            },
+            {
+              "rank": 19,
+              "ticker": "600988.SH",
+              "name": "赤峰黄金",
+              "expected_return": 0.003136576436673229,
+              "reference_close": 35.3,
+              "realized_return": null
+            },
+            {
+              "rank": 20,
+              "ticker": "603799.SH",
+              "name": "华友钴业",
+              "expected_return": 0.0031169351395375407,
+              "reference_close": 29.89,
+              "realized_return": null
+            }
+          ]
+        },
+        {
+          "days": 3,
+          "exit_date": "20261127",
+          "top20_expected_return": 0.00013943209643497943,
+          "candidates": [
+            {
+              "rank": 1,
+              "ticker": "603021.SH",
+              "name": "*ST华鹏",
+              "expected_return": 0.0014090421070517703,
+              "reference_close": 3.2,
+              "realized_return": null
+            },
+            {
+              "rank": 2,
+              "ticker": "000301.SZ",
+              "name": "东方盛虹",
+              "expected_return": 0.001098376461289692,
+              "reference_close": 9.84,
+              "realized_return": null
+            },
+            {
+              "rank": 3,
+              "ticker": "600663.SH",
+              "name": "陆家嘴",
+              "expected_return": 0.0009421948793879673,
+              "reference_close": 6.97,
+              "realized_return": null
+            },
+            {
+              "rank": 4,
+              "ticker": "603960.SH",
+              "name": "克来机电",
+              "expected_return": 0.0009183258197075451,
+              "reference_close": 15.37,
+              "realized_return": null
+            },
+            {
+              "rank": 5,
+              "ticker": "688581.SH",
+              "name": "安杰思",
+              "expected_return": 0.00047353937039280695,
+              "reference_close": 47.39,
+              "realized_return": null
+            },
+            {
+              "rank": 6,
+              "ticker": "920599.BJ",
+              "name": "同力股份",
+              "expected_return": 0.0004641063340607224,
+              "reference_close": 16.03,
+              "realized_return": null
+            },
+            {
+              "rank": 7,
+              "ticker": "300957.SZ",
+              "name": "贝泰妮",
+              "expected_return": 0.00034194305108816575,
+              "reference_close": 26.25,
+              "realized_return": null
+            },
+            {
+              "rank": 8,
+              "ticker": "301367.SZ",
+              "name": "瑞迈特",
+              "expected_return": 0.00025357041291234304,
+              "reference_close": 38.75,
+              "realized_return": null
+            },
+            {
+              "rank": 9,
+              "ticker": "920101.BJ",
+              "name": "志高机械",
+              "expected_return": 4.546216596657687e-05,
+              "reference_close": 15.23,
+              "realized_return": null
+            },
+            {
+              "rank": 10,
+              "ticker": "688211.SH",
+              "name": "中科微至",
+              "expected_return": -4.185138166958816e-05,
+              "reference_close": 25.75,
+              "realized_return": null
+            },
+            {
+              "rank": 11,
+              "ticker": "600595.SH",
+              "name": "中孚实业",
+              "expected_return": -5.1756056847706254e-05,
+              "reference_close": 4.77,
+              "realized_return": null
+            },
+            {
+              "rank": 12,
+              "ticker": "920976.BJ",
+              "name": "视声智能",
+              "expected_return": -0.00018224801323383708,
+              "reference_close": 17.14,
+              "realized_return": null
+            },
+            {
+              "rank": 13,
+              "ticker": "001313.SZ",
+              "name": "粤海饲料",
+              "expected_return": -0.00028430865521526707,
+              "reference_close": 5.92,
+              "realized_return": null
+            },
+            {
+              "rank": 14,
+              "ticker": "000877.SZ",
+              "name": "天山股份",
+              "expected_return": -0.00030025151311739327,
+              "reference_close": 2.8,
+              "realized_return": null
+            },
+            {
+              "rank": 15,
+              "ticker": "603387.SH",
+              "name": "基蛋生物",
+              "expected_return": -0.00032691733189865214,
+              "reference_close": 8.25,
+              "realized_return": null
+            },
+            {
+              "rank": 16,
+              "ticker": "603162.SH",
+              "name": "海通发展",
+              "expected_return": -0.00034015712709140316,
+              "reference_close": 9.4,
+              "realized_return": null
+            },
+            {
+              "rank": 17,
+              "ticker": "920806.BJ",
+              "name": "云星宇",
+              "expected_return": -0.00037793052401044686,
+              "reference_close": 8.21,
+              "realized_return": null
+            },
+            {
+              "rank": 18,
+              "ticker": "603605.SH",
+              "name": "珀莱雅",
+              "expected_return": -0.0003810889533625147,
+              "reference_close": 47.66,
+              "realized_return": null
+            },
+            {
+              "rank": 19,
+              "ticker": "000593.SZ",
+              "name": "德龙汇能",
+              "expected_return": -0.0004187697977012352,
+              "reference_close": 19.26,
+              "realized_return": null
+            },
+            {
+              "rank": 20,
+              "ticker": "605090.SH",
+              "name": "九丰能源",
+              "expected_return": -0.00045263931900995725,
+              "reference_close": 26.57,
+              "realized_return": null
+            }
+          ]
+        },
+        {
+          "days": 5,
+          "exit_date": "20261201",
+          "top20_expected_return": -0.005740319922309682,
+          "candidates": [
+            {
+              "rank": 1,
+              "ticker": "300957.SZ",
+              "name": "贝泰妮",
+              "expected_return": -0.003519121799101689,
+              "reference_close": 26.25,
+              "realized_return": null
+            },
+            {
+              "rank": 2,
+              "ticker": "600663.SH",
+              "name": "陆家嘴",
+              "expected_return": -0.004016403009713556,
+              "reference_close": 6.97,
+              "realized_return": null
+            },
+            {
+              "rank": 3,
+              "ticker": "000301.SZ",
+              "name": "东方盛虹",
+              "expected_return": -0.004116968160021666,
+              "reference_close": 9.84,
+              "realized_return": null
+            },
+            {
+              "rank": 4,
+              "ticker": "603605.SH",
+              "name": "珀莱雅",
+              "expected_return": -0.004638643728705431,
+              "reference_close": 47.66,
+              "realized_return": null
+            },
+            {
+              "rank": 5,
+              "ticker": "000877.SZ",
+              "name": "天山股份",
+              "expected_return": -0.00471184170197835,
+              "reference_close": 2.8,
+              "realized_return": null
+            },
+            {
+              "rank": 6,
+              "ticker": "600339.SH",
+              "name": "中油工程",
+              "expected_return": -0.005233524011221187,
+              "reference_close": 2.89,
+              "realized_return": null
+            },
+            {
+              "rank": 7,
+              "ticker": "600777.SH",
+              "name": "新潮能源",
+              "expected_return": -0.0056338841253645265,
+              "reference_close": 3.89,
+              "realized_return": null
+            },
+            {
+              "rank": 8,
+              "ticker": "300483.SZ",
+              "name": "首华燃气",
+              "expected_return": -0.005675814834503157,
+              "reference_close": 18.06,
+              "realized_return": null
+            },
+            {
+              "rank": 9,
+              "ticker": "301367.SZ",
+              "name": "瑞迈特",
+              "expected_return": -0.005920918022259352,
+              "reference_close": 38.75,
+              "realized_return": null
+            },
+            {
+              "rank": 10,
+              "ticker": "603639.SH",
+              "name": "海利尔",
+              "expected_return": -0.006056077160549448,
+              "reference_close": 8.41,
+              "realized_return": null
+            },
+            {
+              "rank": 11,
+              "ticker": "601555.SH",
+              "name": "东吴证券",
+              "expected_return": -0.006351462318335509,
+              "reference_close": 7.23,
+              "realized_return": null
+            },
+            {
+              "rank": 12,
+              "ticker": "920599.BJ",
+              "name": "同力股份",
+              "expected_return": -0.006367261836193803,
+              "reference_close": 16.03,
+              "realized_return": null
+            },
+            {
+              "rank": 13,
+              "ticker": "600315.SH",
+              "name": "上海家化",
+              "expected_return": -0.006372407244831973,
+              "reference_close": 15.95,
+              "realized_return": null
+            },
+            {
+              "rank": 14,
+              "ticker": "000800.SZ",
+              "name": "一汽解放",
+              "expected_return": -0.006403381404342385,
+              "reference_close": 5.22,
+              "realized_return": null
+            },
+            {
+              "rank": 15,
+              "ticker": "300699.SZ",
+              "name": "光威复材",
+              "expected_return": -0.006585349641507575,
+              "reference_close": 19.38,
+              "realized_return": null
+            },
+            {
+              "rank": 16,
+              "ticker": "920806.BJ",
+              "name": "云星宇",
+              "expected_return": -0.006606804614802949,
+              "reference_close": 8.21,
+              "realized_return": null
+            },
+            {
+              "rank": 17,
+              "ticker": "002016.SZ",
+              "name": "世荣兆业",
+              "expected_return": -0.006622124223629232,
+              "reference_close": 3.6,
+              "realized_return": null
+            },
+            {
+              "rank": 18,
+              "ticker": "688122.SH",
+              "name": "西部超导",
+              "expected_return": -0.006641736788501253,
+              "reference_close": 40.15,
+              "realized_return": null
+            },
+            {
+              "rank": 19,
+              "ticker": "002304.SZ",
+              "name": "洋河股份",
+              "expected_return": -0.006657495884086608,
+              "reference_close": 35.1,
+              "realized_return": null
+            },
+            {
+              "rank": 20,
+              "ticker": "920119.BJ",
+              "name": "美德乐",
+              "expected_return": -0.0066751779365440056,
+              "reference_close": 41.06,
+              "realized_return": null
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

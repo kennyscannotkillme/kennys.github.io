@@ -12,8 +12,10 @@
  * 按期限分栏、历史记录回看与结果匹配（forecast_id → ticker → days）。
  * 缺值一律显式标注，不用 0 代替。
  */
-import { useCallback, useEffect, useMemo, useState } from 'react';
+import { useCallback, useMemo, useState } from 'react';
 import { TableScroll } from './hhh-ui';
+import { ResearchEstimates, useResearchEstimates } from './hhh-research-estimates';
+import { useJournalFile } from './use-journal-file';
 
 /* ── 数据契约（expected-return.json / schema_version 1） ─── */
 
@@ -223,49 +225,6 @@ function foldsText(v: unknown): string {
   return s || NO_DATA;
 }
 
-/* ── 取数（相对地址 + AbortController，不走构建期 import） ─ */
-
-type LoadState = 'loading' | 'ready' | 'error';
-
-function useExpectedReturn() {
-  const [data, setData] = useState<ExpectedReturnData | null>(null);
-  const [state, setState] = useState<LoadState>('loading');
-  const [error, setError] = useState('');
-  const [nonce, setNonce] = useState(0);
-
-  useEffect(() => {
-    const ac = new AbortController();
-    let alive = true;
-    void (async () => {
-      try {
-        const res = await fetch(JSON_PATH, { signal: ac.signal, cache: 'no-cache' });
-        if (!res.ok) throw new Error(`HTTP ${res.status}`);
-        const json: unknown = await res.json();
-        if (!alive) return;
-        setData(json && typeof json === 'object' ? (json as ExpectedReturnData) : null);
-        setState('ready');
-      } catch (e) {
-        if (ac.signal.aborted || !alive) return;
-        setData(null);
-        setError(e instanceof Error ? e.message : String(e));
-        setState('error');
-      }
-    })();
-    return () => {
-      alive = false;
-      ac.abort();
-    };
-  }, [nonce]);
-
-  const reload = useCallback(() => {
-    setState('loading');
-    setError('');
-    setNonce((n) => n + 1);
-  }, []);
-
-  return { data, state, error, reload };
-}
-
 /* ── 单只候选卡片 ───────────────────────────────────────── */
 
 function PickCard({
@@ -345,7 +304,8 @@ function PickCard({
 /* ── 模块 ───────────────────────────────────────────────── */
 
 export default function ReturnJournal() {
-  const { data, state, error, reload } = useExpectedReturn();
+  const { data, state, error, reload } = useJournalFile<ExpectedReturnData>(JSON_PATH);
+  const estimates = useResearchEstimates();
   const [picked, setPicked] = useState('');
   const [tab, setTab] = useState<number | null>(null);
   const [expanded, setExpanded] = useState<Record<string, boolean>>({});
@@ -423,13 +383,13 @@ export default function ReturnJournal() {
   const counts = record?.universe_counts ?? null;
   const recordId = str(record?.id);
 
-  return (
+  const journal = (
     <section className="er-journal" aria-label="全A股三期限预期收益" data-testid="hhh-return-journal">
       <div className="er-heading">
         <div>
-          <h1>全 A 股 · 三期限预期收益</h1>
+          <h1>全 A 股 · 正式三期限预期收益</h1>
           <p>
-            每日用最新行情重排沪、深、北 A 股。三个期限独立选股，每天的名单与预测永久留档。
+            按信号日保留原始排名、参考价格与后续核定的实际收益。
           </p>
         </div>
         {records.length ? (
@@ -731,4 +691,21 @@ export default function ReturnJournal() {
       ) : null}
     </section>
   );
+  const estimateDate = estimates.data?.records[0]?.signal_date ?? '';
+  const formalDate = str(records[0]?.signal_date);
+  const research = <ResearchEstimates feed={estimates} />;
+
+  if (state === 'loading' || estimates.state === 'loading') {
+    return <output className="er-state" aria-live="polite">正在读取三期限排名…</output>;
+  }
+  if (estimateDate > formalDate) {
+    return <>{research}<details className="research-archive">
+      <summary>正式预测与实际收益{formalDate ? ` · 最近信号 ${dayText(formalDate)}` : ''}</summary>
+      {journal}
+    </details></>;
+  }
+  return <>{journal}<details className="research-archive">
+    <summary>跨源研究估算{estimateDate ? ` · 最近信号 ${dayText(estimateDate)}` : ''}</summary>
+    {research}
+  </details></>;
 }

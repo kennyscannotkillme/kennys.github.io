@@ -16,7 +16,7 @@ No account or installation required. Desktop and mobile supported. / 无需注�
 
 ## Start here: a 30-second tour / 30 秒开始体验
 
-1. [Open the daily journal / 打开每日研究](https://kennyscannotkillme.github.io/kennys.github.io/HHH/#daily). Compare T+1, T+3 and T+5, then check the signal and observation dates. / 对比三个期限，并查看信号与观察日期。
+1. [Open the daily journal / 打开每日研究](https://kennyscannotkillme.github.io/kennys.github.io/HHH/#daily). Compare the T+1, T+3 and T+5 rankings, expand each to 20 stocks, and check the sources used to estimate missing adjustment factors. Earlier estimates are listed by creation time. Open the formal forecast archive for recorded outcomes. / 比较三个期限，展开各期前 20 名，并查看缺失复权因子的估算来源。过往研究估算可按生成时间回看，已核定的实际收益见正式预测档案。
 2. Read the validation panel. It includes unsuccessful results and baselines, not just forecasts. / 查看验证面板，其中保留未成功的结果与基线对照。
 3. Tell us what is unclear: [feedback / 提建议](https://github.com/kennyscannotkillme/kennys.github.io/issues/new?template=feedback.yml) · [report a problem / 报告问题](https://github.com/kennyscannotkillme/kennys.github.io/issues/new?template=bug_report.yml). If useful, **Star** the repository to bookmark it. / 如果有帮助，欢迎点 **Star** 收藏。
 

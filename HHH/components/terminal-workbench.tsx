@@ -127,7 +127,7 @@ export default function TerminalWorkbench() {
           <span className="tm-dot" aria-hidden="true" />
           <span title="产业研究数据截止日">产业至 {day(industry?.as_of)}</span>
           <span className="tm-dot" aria-hidden="true" />
-          <span title="本快照的生成时间，与数据截止日不同">导出 {stampUtc(analytics?.generated_at)}</span>
+          <span title="模拟账本的导出时间">账本导出 {stampUtc(analytics?.generated_at)}</span>
           <button type="button" className="tm-legacy" onClick={() => setLegacy(true)}>
             旧版工作台
           </button>

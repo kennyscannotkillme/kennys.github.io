@@ -153,3 +153,20 @@ body:has(.tm-shell){background:#eeeef0}
  .er-state.is-inline{margin:0 10px 10px}
 }
 @media(min-width:701px){.er-horizon.is-mobile-hidden{display:block}}
+
+.estimate-link { display:flex; align-items:center; justify-content:space-between; gap:12px; text-decoration:none; color:var(--tm-ink) }
+.estimate-link span { margin-left:12px; font-size:13px; color:var(--tm-ink-2) }
+.estimate-link svg { flex:none }
+.estimate-mean { display:flex; align-items:baseline; justify-content:space-between; gap:8px; padding:12px; font-size:13px }
+.estimate-mean strong { font:600 19px Georgia,serif; font-variant-numeric:tabular-nums }
+.estimate-table { border-collapse:collapse; width:100%; font-size:13px; font-variant-numeric:tabular-nums }
+.estimate-table th,.estimate-table td { padding:8px 6px; text-align:right; white-space:nowrap; border-top:1px solid var(--tm-line-soft) }
+.estimate-table thead th { font-size:11px; font-weight:500; background:var(--tm-surface-2) }
+.estimate-table th:nth-child(2) { text-align:left; white-space:normal }
+.estimate-table small { display:block; font-size:11px; font-weight:400; color:var(--tm-ink-3) }
+.estimate-table th:last-child,.estimate-table td:last-child { padding-right:12px }
+.research-archive > .er-journal { padding:12px }
+@media(max-width:900px) { .estimate-link span { display:block; margin:3px 0 0 } }
+@media(min-width:701px) and (max-width:940px) {
+  .estimate-journal .er-horizons { grid-template-columns:repeat(auto-fit,minmax(265px,1fr)) }
+}
